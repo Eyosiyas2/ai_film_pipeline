@@ -1,0 +1,20 @@
+{
+  "original": "ወራት አለፉ። ችግኙ ትልቅ ዛፍ ሆነ።",
+  "edited": "ወራት አለፉ። ትንሹ ችግኝ ትልቅ ዛፍ ሆነ።",
+  "rewritten": [
+    "shot_08.wav"
+  ],
+  "reused": [
+    "shot_01.wav",
+    "shot_02.wav",
+    "shot_03.wav",
+    "shot_04.wav",
+    "shot_05.wav",
+    "shot_06.wav",
+    "shot_07.wav",
+    "shot_09.wav",
+    "shot_10.wav"
+  ],
+  "seconds": 5.44,
+  "edited_text_sha256": "9132b2fe8042af2cc515c1525a80c89927fb74cf26ada65b773095fa2fc4eb0f"
+}

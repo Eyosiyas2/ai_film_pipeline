@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "storyboard.schema.json",
+  "title": "A Drop of Hope storyboard",
+  "type": "object",
+  "required": [
+    "title",
+    "language",
+    "style_block",
+    "logline",
+    "shots",
+    "title_amharic",
+    "character_prompt",
+    "title_card_seconds",
+    "end_card_seconds",
+    "end_card_text"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "title_amharic": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "logline": {
+      "type": "string"
+    },
+    "audience": {
+      "type": "string"
+    },
+    "intent": {
+      "type": "string"
+    },
+    "style_block": {
+      "type": "string"
+    },
+    "character_prompt": {
+      "type": "string"
+    },
+    "title_card_seconds": {
+      "type": "number",
+      "minimum": 2,
+      "maximum": 5
+    },
+    "end_card_seconds": {
+      "type": "number",
+      "minimum": 2,
+      "maximum": 5
+    },
+    "end_card_text": {
+      "type": "string"
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "reason",
+          "duration_seconds",
+          "narration",
+          "subtitle_en",
+          "image_prompt",
+          "motion_prompt",
+          "camera",
+          "seed"
+        ],
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "title": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 8
+          },
+          "duration_seconds": {
+            "type": "number",
+            "minimum": 3,
+            "maximum": 15
+          },
+          "narration": {
+            "type": "string",
+            "minLength": 4
+          },
+          "subtitle_en": {
+            "type": "string",
+            "minLength": 4
+          },
+          "image_prompt": {
+            "type": "string",
+            "minLength": 20
+          },
+          "motion_prompt": {
+            "type": "string",
+            "minLength": 8
+          },
+          "camera": {
+            "enum": [
+              "push_in",
+              "pull_out",
+              "pan_left",
+              "pan_right"
+            ]
+          },
+          "seed": {
+            "type": "integer"
+          },
+          "music_cue": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

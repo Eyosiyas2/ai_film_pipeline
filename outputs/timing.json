@@ -1,0 +1,57 @@
+{
+  "title_seconds": 3.0,
+  "end_seconds": 3.5,
+  "shots": [
+    {
+      "id": 1,
+      "audio_seconds": 6.16,
+      "seconds": 6.61
+    },
+    {
+      "id": 2,
+      "audio_seconds": 6.61,
+      "seconds": 8.0
+    },
+    {
+      "id": 3,
+      "audio_seconds": 5.28,
+      "seconds": 7.0
+    },
+    {
+      "id": 4,
+      "audio_seconds": 3.78,
+      "seconds": 4.23
+    },
+    {
+      "id": 5,
+      "audio_seconds": 4.32,
+      "seconds": 6.0
+    },
+    {
+      "id": 6,
+      "audio_seconds": 8.89,
+      "seconds": 10.0
+    },
+    {
+      "id": 7,
+      "audio_seconds": 4.07,
+      "seconds": 6.0
+    },
+    {
+      "id": 8,
+      "audio_seconds": 3.81,
+      "seconds": 5.0
+    },
+    {
+      "id": 9,
+      "audio_seconds": 9.15,
+      "seconds": 9.6
+    },
+    {
+      "id": 10,
+      "audio_seconds": 5.23,
+      "seconds": 7.0
+    }
+  ],
+  "total_seconds": 75.94
+}

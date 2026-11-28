@@ -1,0 +1,5 @@
+python-dotenv
+numpy
+pillow
+imageio-ffmpeg
+jsonschema
